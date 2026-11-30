@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b1220" />
+    <meta name="description" content="A tiny browser platformer made with Phaser and TypeScript." />
+    <title>Little Platformer</title>
+  </head>
+  <body>
+    <main class="page">
+      <header class="intro">
+        <p class="eyebrow">A tiny platform game</p>
+        <h1>Little Platformer</h1>
+        <p class="subtitle">Jump across the platforms and reach the green exit.</p>
+      </header>
+      <section class="game-frame" aria-label="Platformer game">
+        <div id="game-canvas"></div>
+      </section>
+      <nav class="controls" aria-label="Game controls">
+        <span><kbd>←</kbd> <kbd>→</kbd> / <kbd>A</kbd> <kbd>D</kbd> Move</span>
+        <span><kbd>↑</kbd> / <kbd>W</kbd> / <kbd>Space</kbd> Jump</span>
+        <span><kbd>R</kbd> Restart</span>
+      </nav>
+      <p class="tip">Tip: falling off the level restarts your run.</p>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
