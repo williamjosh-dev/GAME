@@ -15,7 +15,7 @@ const game = new Phaser.Game({
   physics: {
     default: 'arcade',
     arcade: {
-      gravity: { y: 1400 },
+      gravity: { x: 0, y: 1400 },
       debug: false,
     },
   },
